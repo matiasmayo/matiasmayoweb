@@ -1,0 +1,295 @@
+@font-face {
+  font-family: "ABCWhyte";
+  src: url("./fonts/ABCWhyte-Regular-Trial.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "ABCWhyteInktrap";
+  src: url("./fonts/ABCWhyteInktrap-Regular-Trial.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+/* ================= RESET ================= */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#131313;
+  color:#fff;
+  body {
+  font-family: "ABCWhyte", sans-serif;
+}
+  overflow-x:hidden;
+}
+
+/* ================= LINKS / HOVERS ================= */
+
+a{
+  color:white;
+  text-decoration:none;
+  transition:opacity .3s ease, transform .3s ease;
+}
+
+a:hover{
+  opacity:.6;
+}
+
+.links a:hover{
+  transform:translateY(-2px);
+}
+
+/* ================= HERO ================= */
+
+.hero{
+  width:100%;
+  padding:50px;
+  display:flex;
+  justify-content:space-between;
+}
+
+.hero-left h1{
+  font-size:clamp(48px,7vw,80px);
+  line-height:.9;
+  font-weight:500;
+}
+
+.hero-info{
+  width:700px;
+  display:grid;
+  grid-template-columns:1fr 1.6fr;
+  gap:64px;
+}
+
+.hero-short p{
+  font-size:16px;
+}
+
+.hero-long p{
+  font-size:14px;
+  line-height:1.6;
+  margin-bottom:20px;
+}
+
+.contact p,
+.links a{
+  font-size:13px;
+}
+
+/* ================= DIVIDER ================= */
+
+.divider{
+  width:calc(100% - 100px);
+  height:1px;
+  background:white;
+  margin:0 auto;
+}
+
+/* ================= PORTFOLIO GRID ================= */
+
+.portfolio{
+  padding:0 50px;
+}
+
+.project{
+  margin-top:100px;
+}
+
+/* CARD PREVIEW */
+
+.project-thumb{
+  display:block;
+  cursor:pointer;
+}
+
+.project video{
+  width:100%;
+  max-width:3000px;
+  display:block;
+  border-radius:2px;
+  transition:transform .4s ease, opacity .4s ease;
+}
+
+.project-thumb:hover video{
+  transform:scale(1.01);
+  opacity:.85;
+}
+
+/* META */
+
+.project-info{
+  max-width:600px;
+  margin-top:20px;
+}
+
+.project-meta p{
+  font-size:12px;
+  line-height:1.4;
+}
+
+/* ================= FULLSCREEN PROJECT ================= */
+
+.project-expanded{
+  display:none;
+}
+
+.project:target .project-expanded{
+  display:flex;
+  position:fixed;
+  inset:0;
+  background:black;
+  z-index:9999;
+  overflow-y:auto;
+}
+
+.project:target .project-thumb{
+  display:none;
+}
+
+.project-content{
+  width:100%;
+  max-width:900px;
+  margin:auto;
+  padding:100px 40px;
+}
+
+.close{
+  position:fixed;
+  top:30px;
+  left:30px;
+  font-size:16px;
+  letter-spacing:1px;
+  opacity:.7;
+}
+
+.close:hover{
+  opacity:1;
+}
+
+/* CONTENIDO INTERNO */
+
+h2{
+  font-size:28px;
+  font-weight:400;
+  margin-bottom:20px;
+}
+
+.project-text{
+  max-width:600px;
+  font-size:15px;
+  line-height:1.6;
+  margin-bottom:60px;
+}
+
+.project-content img{
+  width:100%;
+  max-width:800px;
+  margin:0 auto 40px auto;
+  display:block;
+  border-radius:2px;
+}
+
+.project-year{
+  font-size:13px;
+  opacity:.6;
+  margin-top:60px;
+}
+
+/* ================= MARQUEE ================= */
+
+.marquee{
+  overflow:hidden;
+  white-space:nowrap;
+  font-size:300px;
+  color:#1b1b1b;
+  padding:40px 0;
+}
+
+.marquee span{
+  display:inline-block;
+  padding-left:100%;
+  animation:marquee 70s linear infinite;
+}
+
+@keyframes marquee{
+  0%{transform:translateX(0);}
+  100%{transform:translateX(-100%);}
+}
+
+/* ================= FOOTER ================= */
+
+.footer{
+  text-align:center;
+  padding:50px 0;
+  font-size:14px;
+  opacity:.6;
+}
+
+/* Oculta marquee y footer cuando un proyecto está abierto */
+
+.project:target ~ .marquee,
+.project:target ~ footer{
+  display:none;
+}
+
+/* ===== ABOUT CARD ===== */
+
+.about-thumb{
+  text-decoration:none;
+  color:white;
+}
+
+.about-preview{
+  padding:120px 50px;
+  border:1px solid rgba(255,255,255,0.2);
+  transition:all .4s ease;
+}
+
+.about-preview h3{
+  font-size:48px;
+  font-weight:400;
+  margin-bottom:20px;
+}
+
+.about-line{
+  font-size:14px;
+  max-width:420px;
+  opacity:0.7;
+}
+
+.about-eyebrow{
+  font-size:12px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  margin-bottom:30px;
+  opacity:0.6;
+}
+
+.about-thumb:hover .about-preview{
+  background:#111;
+}
+
+* {
+  font-family: "ABCWhyte", sans-serif !important;
+}
+
+.inktrap {
+  font-family: "ABCWhyteInktrap", sans-serif;
+}
+
+h1{
+  font-family: "ABCWhyteInktrap" !important;
+}
+
+.marquee span{
+  font-family: "ABCWhyteInktrap" !important;
+}
+
